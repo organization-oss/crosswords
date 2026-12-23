@@ -22,7 +22,7 @@ See `infra/config/bootstrap.json`.
 
 ```json
 {
-  "repository": "gardusi-gustavo/game-crosswords",
+  "repository": "organization-oss/game-crosswords",
   "default_branch": "main",
   "required_approvals": 1,
   "squash_merge": true,
